@@ -1,0 +1,6 @@
+{
+  "name": "MS Fitness",
+  "description": "Premium luxury gym in Sainik Farm, New Delhi. Stronger Body, Stronger You.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
